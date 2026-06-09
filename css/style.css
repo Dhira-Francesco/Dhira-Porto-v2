@@ -1,0 +1,3038 @@
+/* =====================================================
+   DHIRA FRANCESCO PORTFOLIO V2
+   Hybrid Apple + Vercel + Linear
+   PART 1 - FOUNDATION
+===================================================== */
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+
+:root {
+
+    --bg: #0f0f10;
+    --surface: #18181b;
+    --surface-2: #202024;
+    --border: #27272a;
+
+    --text: #fafafa;
+    --text-secondary: #a1a1aa;
+
+    --primary: #ffffff;
+    --accent: #3b82f6;
+
+    --shadow-sm:
+        0 4px 12px rgba(0,0,0,.15);
+
+    --shadow-md:
+        0 12px 32px rgba(0,0,0,.20);
+
+    --shadow-lg:
+        0 20px 60px rgba(0,0,0,.30);
+
+    --radius-sm: 12px;
+    --radius-md: 18px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
+
+    --container: 1240px;
+
+    --transition:
+        0.25s ease;
+
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light-mode {
+
+    --bg: #f7f7f8;
+
+    --surface: #ffffff;
+
+    --surface-2: #f3f4f6;
+
+    --border: #e5e7eb;
+
+    --text: #111827;
+
+    --text-secondary: #6b7280;
+
+    --primary: #111827;
+
+    --shadow-sm:
+        0 4px 12px rgba(0,0,0,.05);
+
+    --shadow-md:
+        0 10px 25px rgba(0,0,0,.08);
+
+    --shadow-lg:
+        0 20px 40px rgba(0,0,0,.10);
+
+}
+
+/* =========================
+   RESET
+========================= */
+
+*,
+*::before,
+*::after {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    font-family: "Inter", sans-serif;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    line-height: 1.7;
+
+    overflow-x: hidden;
+
+    transition:
+        background-color .25s ease,
+        color .25s ease;
+
+}
+
+img {
+
+    display: block;
+
+    width: 100%;
+
+}
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+ul {
+
+    list-style: none;
+
+}
+
+button {
+
+    border: none;
+
+    background: none;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1,
+h2,
+h3,
+h4 {
+
+    line-height: 1.1;
+
+    color: var(--text);
+
+}
+
+h1 {
+
+    font-size: clamp(3.5rem, 8vw, 6rem);
+
+    font-weight: 800;
+
+    letter-spacing: -3px;
+
+}
+
+h2 {
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    font-weight: 700;
+
+    letter-spacing: -1px;
+
+}
+
+h3 {
+
+    font-size: 1.4rem;
+
+    font-weight: 700;
+
+}
+
+p {
+
+    color: var(--text-secondary);
+
+}
+
+.section-heading {
+
+    margin-bottom: 4rem;
+
+}
+
+.section-heading span {
+
+    display: inline-block;
+
+    margin-bottom: 1rem;
+
+    font-size: .85rem;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+
+}
+
+.section-heading h2 {
+
+    max-width: 800px;
+
+}
+
+.section-subtitle {
+
+    margin-top: 1rem;
+
+    max-width: 700px;
+
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+
+    width:
+        min(
+            calc(100% - 48px),
+            var(--container)
+        );
+
+    margin-inline: auto;
+
+}
+
+/* =========================
+   SECTION SPACING
+========================= */
+
+.hero-v2,
+.case-hero {
+
+    padding-top: 8rem;
+
+    padding-bottom: 6rem;
+
+}
+
+.case-section {
+
+    padding: 7rem 0;
+
+}
+
+.other-projects,
+.experience-v2,
+.skills-v2,
+.contact-v2 {
+
+    padding: 7rem 0;
+
+}
+
+.featured-case-study {
+
+    padding: 6rem 0;
+
+}
+
+.why-it-matters {
+
+    padding-bottom: 7rem;
+
+}
+
+.proof-bar {
+
+    padding-bottom: 5rem;
+
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 999;
+
+    backdrop-filter: blur(18px);
+
+    background:
+        rgba(15,15,16,.80);
+
+    border-bottom:
+        1px solid rgba(255,255,255,.04);
+
+}
+
+body.light-mode .navbar {
+
+    background:
+        rgba(255,255,255,.85);
+
+    border-bottom:
+        1px solid rgba(0,0,0,.05);
+
+}
+
+.nav-wrapper {
+
+    height: 74px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+.logo {
+
+    font-weight: 700;
+
+    font-size: .92rem;
+
+    letter-spacing: 1px;
+
+}
+
+.nav-links {
+
+    display: flex;
+
+    gap: 2rem;
+
+}
+
+.nav-links a {
+
+    color: var(--text-secondary);
+
+    transition: var(--transition);
+
+    font-size: .95rem;
+
+}
+
+.nav-links a:hover {
+
+    color: var(--text);
+
+}
+
+.nav-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 1rem;
+
+}
+
+/* =========================
+   THEME BUTTON
+========================= */
+
+.theme-btn {
+
+    width: 44px;
+
+    height: 44px;
+
+    border-radius: 999px;
+
+    border: 1px solid var(--border);
+
+    background: var(--surface);
+
+    transition: var(--transition);
+
+}
+
+.theme-btn:hover {
+
+    transform: translateY(-2px);
+
+    background: var(--surface-2);
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: .5rem;
+
+    padding: 14px 24px;
+
+    border-radius: 999px;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+
+}
+
+.btn-primary {
+
+    background: var(--text);
+
+    color: var(--bg);
+
+}
+
+.btn-primary:hover {
+
+    transform: translateY(-3px);
+
+    opacity: .92;
+
+}
+
+.btn-secondary {
+
+    border: 1px solid var(--border);
+
+    background: transparent;
+
+    color: var(--text);
+
+}
+
+.btn-secondary:hover {
+
+    background: var(--surface);
+
+    transform: translateY(-3px);
+
+}
+
+/* =========================
+   GLOBAL CARD SYSTEM
+========================= */
+
+.card-base {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-xl);
+
+    transition: var(--transition);
+
+}
+
+.card-base:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--surface-2);
+
+}
+
+/* =========================
+   GLOBAL IMAGE STYLE
+========================= */
+
+.case-hero-image img,
+.design-card img,
+.challenge-image img,
+.showcase-slide img {
+
+    border-radius: var(--radius-lg);
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow-md);
+
+}
+
+/* =========================
+   SELECTION
+========================= */
+
+::selection {
+
+    background:
+        rgba(255,255,255,.15);
+
+}
+
+body.light-mode ::selection {
+
+    background:
+        rgba(0,0,0,.12);
+
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: var(--bg);
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: var(--border);
+
+    border-radius: 999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: var(--text-secondary);
+
+}
+/* =====================================================
+   PART 2
+   HOMEPAGE
+   Hero
+   Proof Bar
+   Featured Case Study
+   Other Projects
+   Experience
+   Skills
+   Contact
+===================================================== */
+
+/* =========================
+   HERO V2
+========================= */
+
+.hero-v2 {
+
+    position: relative;
+
+}
+
+.hero-v2-grid {
+
+    display: grid;
+
+    grid-template-columns: 1.2fr .8fr;
+
+    gap: 4rem;
+
+    align-items: center;
+
+}
+
+.hero-label {
+
+    display: inline-block;
+
+    margin-bottom: 1rem;
+
+    font-size: .9rem;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+
+}
+
+.hero-v2-content h2 {
+
+    margin-top: 1rem;
+
+    margin-bottom: 1rem;
+
+    max-width: 700px;
+
+}
+
+.hero-description {
+
+    font-size: 1.1rem;
+
+    margin-bottom: 2rem;
+
+    max-width: 700px;
+
+}
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 1rem;
+
+    flex-wrap: wrap;
+
+}
+
+.hero-profile {
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.profile-card {
+
+    width: 340px;
+
+    height: 340px;
+
+    overflow: hidden;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow-lg);
+
+    background: var(--surface);
+
+}
+
+.profile-card img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+/* =========================
+   PROOF BAR
+========================= */
+
+.proof-items {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 1rem;
+
+    justify-content: center;
+
+}
+
+.proof-pill {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: .6rem;
+
+    padding: .9rem 1.3rem;
+
+    border-radius: 999px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    color: var(--text-secondary);
+
+    transition: var(--transition);
+
+}
+
+.proof-pill:hover {
+
+    transform: translateY(-3px);
+
+    background: var(--surface-2);
+
+}
+
+.proof-pill strong {
+
+    color: var(--text);
+
+}
+
+/* =========================
+   FEATURED CASE STUDY
+========================= */
+
+.case-study-card {
+
+    display: grid;
+
+    grid-template-columns: .9fr 1.1fr;
+
+    gap: 2rem;
+
+    align-items: center;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-xl);
+
+    padding: 2rem;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-md);
+
+}
+
+.case-study-company {
+
+    display: inline-block;
+
+    margin-bottom: 1rem;
+
+    color: var(--text-secondary);
+
+    font-size: .95rem;
+
+}
+
+.case-study-content h3 {
+
+    font-size: clamp(2rem, 3vw, 3rem);
+
+    margin-bottom: 1rem;
+
+}
+
+.case-study-content p {
+
+    max-width: 520px;
+
+    margin-bottom: 1.5rem;
+
+}
+
+.case-study-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: .75rem;
+
+    margin-bottom: 1.5rem;
+
+}
+
+.case-study-tags span {
+
+    padding: .65rem .95rem;
+
+    border-radius: 999px;
+
+    border: 1px solid var(--border);
+
+    background: var(--bg);
+
+    font-size: .85rem;
+
+}
+
+.case-study-highlight {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: .7rem 1rem;
+
+    border-radius: 999px;
+
+    background: rgba(59,130,246,.12);
+
+    border: 1px solid rgba(59,130,246,.25);
+
+    margin-bottom: 1.5rem;
+
+    color: var(--text);
+
+    font-size: .9rem;
+
+}
+
+.case-study-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: .5rem;
+
+    font-weight: 600;
+
+    color: var(--text);
+
+}
+
+.case-study-image img {
+
+    width: 100%;
+
+    border-radius: var(--radius-lg);
+
+}
+
+/* =========================
+   WHY THIS PROJECT MATTERS
+========================= */
+
+.value-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 1.5rem;
+
+}
+
+.value-card {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-lg);
+
+    padding: 2rem;
+
+    transition: var(--transition);
+
+}
+
+.value-card:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--surface-2);
+
+}
+
+.value-card h3 {
+
+    margin-bottom: .75rem;
+
+}
+
+/* =========================
+   OTHER PROJECTS
+========================= */
+
+.project-stack {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2rem;
+
+}
+
+.secondary-project-card {
+
+    display: grid;
+
+    grid-template-columns: 380px 1fr;
+
+    gap: 2rem;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-xl);
+
+    overflow: hidden;
+
+    transition: var(--transition);
+
+}
+
+.secondary-project-card:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--surface-2);
+
+}
+
+.secondary-project-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.secondary-project-content {
+
+    padding: 2rem;
+
+}
+
+.secondary-label {
+
+    display: inline-block;
+
+    margin-bottom: .75rem;
+
+    font-size: .8rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    color: var(--text-secondary);
+
+}
+
+.secondary-project-content h3 {
+
+    margin-bottom: .75rem;
+
+}
+
+.secondary-company {
+
+    margin-bottom: 1rem;
+
+}
+
+.secondary-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: .75rem;
+
+    margin-top: 1.5rem;
+
+}
+
+.secondary-tags span {
+
+    padding: .55rem .85rem;
+
+    border-radius: 999px;
+
+    border: 1px solid var(--border);
+
+    background: var(--bg);
+
+    font-size: .85rem;
+
+}
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.experience-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 1.5rem;
+
+}
+
+.experience-card {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-lg);
+
+    padding: 2rem;
+
+    transition: var(--transition);
+
+}
+
+.experience-card:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--surface-2);
+
+}
+
+.experience-card h3 {
+
+    margin-bottom: .75rem;
+
+}
+
+.experience-card span {
+
+    display: inline-block;
+
+    margin-bottom: 1rem;
+
+    color: var(--text-secondary);
+
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills-v2-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 1.5rem;
+
+}
+
+.skill-box {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-lg);
+
+    padding: 2rem;
+
+}
+
+.skill-box h3 {
+
+    margin-bottom: 1.25rem;
+
+}
+
+.skill-box ul {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: .75rem;
+
+}
+
+.skill-box li {
+
+    color: var(--text-secondary);
+
+}
+
+.tools-wrapper {
+
+    margin-top: 2rem;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: .75rem;
+
+}
+
+.tool-pill {
+
+    padding: .7rem 1rem;
+
+    border-radius: 999px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    font-size: .9rem;
+
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-v2-card {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-xl);
+
+    padding: 4rem;
+
+    text-align: center;
+
+}
+
+.contact-v2-card span {
+
+    display: inline-block;
+
+    margin-bottom: 1rem;
+
+    color: var(--text-secondary);
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    font-size: .85rem;
+
+}
+
+.contact-v2-card h2 {
+
+    margin-bottom: 1rem;
+
+}
+
+.contact-v2-card p {
+
+    max-width: 700px;
+
+    margin: 0 auto 2rem;
+
+}
+
+.contact-actions {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 1rem;
+
+}
+
+/* =========================
+   FOOTER V2
+========================= */
+
+.footer-v2 {
+
+    border-top: 1px solid var(--border);
+
+    padding: 2rem 0;
+
+}
+
+.footer-content {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 2rem;
+
+}
+
+.footer-content strong {
+
+    display: block;
+
+    margin-bottom: .25rem;
+
+}
+/* =====================================================
+   PART 3
+   CASE STUDY PAGES
+   inventory.html
+   maintenance.html
+   serina.html
+===================================================== */
+
+/* =========================
+   CASE HERO
+========================= */
+
+.case-hero {
+
+    text-align: center;
+
+}
+
+.case-label {
+
+    display: inline-block;
+
+    margin-bottom: 1rem;
+
+    padding: .7rem 1rem;
+
+    border-radius: 999px;
+
+    border: 1px solid var(--border);
+
+    background: var(--surface);
+
+    font-size: .85rem;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+
+}
+
+.case-company {
+
+    margin-top: 1rem;
+
+    margin-bottom: 1rem;
+
+    font-size: 1.1rem;
+
+    color: var(--text-secondary);
+
+}
+
+.case-intro {
+
+    max-width: 800px;
+
+    margin: 0 auto 2rem;
+
+    font-size: 1.1rem;
+
+}
+
+.case-role-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: .75rem;
+
+    margin-bottom: 3rem;
+
+}
+
+.case-role-tags span {
+
+    padding: .75rem 1rem;
+
+    border-radius: 999px;
+
+    border: 1px solid var(--border);
+
+    background: var(--surface);
+
+    font-size: .9rem;
+
+}
+
+.case-hero-image {
+
+    margin-top: 3rem;
+
+}
+
+.case-hero-image img {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+}
+
+/* =========================
+   CHALLENGE SECTION
+========================= */
+
+.challenge-layout {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 3rem;
+
+    align-items: center;
+
+}
+
+.challenge-points {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1.5rem;
+
+}
+
+.challenge-item {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-lg);
+
+    padding: 1.75rem;
+
+    transition: var(--transition);
+
+}
+
+.challenge-item:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--surface-2);
+
+}
+
+.challenge-item h3 {
+
+    margin-bottom: .75rem;
+
+}
+
+.challenge-image img {
+
+    width: 100%;
+
+}
+
+/* =========================
+   BUSINESS UNDERSTANDING
+========================= */
+
+.business-understanding {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 1.5rem;
+
+}
+
+.business-card {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-lg);
+
+    padding: 2rem;
+
+    transition: var(--transition);
+
+}
+
+.business-card:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--surface-2);
+
+}
+
+.business-card h3 {
+
+    margin-bottom: .75rem;
+
+}
+
+/* =========================
+   DESIGN GRID
+========================= */
+
+.design-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 1.5rem;
+
+}
+
+.design-card {
+
+    overflow: hidden;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-xl);
+
+    transition: var(--transition);
+
+}
+
+.design-card:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--surface-2);
+
+}
+
+.design-card img {
+
+    width: 100%;
+
+    height: 260px;
+
+    object-fit: cover;
+
+}
+
+.design-content {
+
+    padding: 1.75rem;
+
+}
+
+.design-content h3 {
+
+    margin-bottom: .75rem;
+
+}
+
+/* =========================
+   VALIDATION SECTION
+========================= */
+
+.validation-layout {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 3rem;
+
+    align-items: center;
+
+}
+
+.validation-image img {
+
+    width: 100%;
+
+}
+
+.validation-content h3 {
+
+    margin-bottom: 1rem;
+
+}
+
+.validation-content p {
+
+    margin-bottom: 1rem;
+
+}
+
+.validation-content p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+/* =========================
+   TAKEAWAYS
+========================= */
+
+.takeaway-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 1.5rem;
+
+}
+
+.takeaway-card {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-lg);
+
+    padding: 2rem;
+
+    transition: var(--transition);
+
+}
+
+.takeaway-card:hover {
+
+    transform: translateY(-4px);
+
+    background: var(--surface-2);
+
+}
+
+.takeaway-card h3 {
+
+    margin-bottom: .75rem;
+
+}
+
+/* =========================
+   SUMMARY SECTION
+========================= */
+
+.case-summary {
+
+    padding-bottom: 6rem;
+
+}
+
+.summary-card {
+
+    text-align: center;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-xl);
+
+    padding: 4rem;
+
+}
+
+.summary-card span {
+
+    display: inline-block;
+
+    margin-bottom: 1rem;
+
+    color: var(--text-secondary);
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    font-size: .85rem;
+
+}
+
+.summary-card h2 {
+
+    margin-bottom: 1.25rem;
+
+}
+
+.summary-card p {
+
+    max-width: 850px;
+
+    margin: 0 auto 1rem;
+
+}
+
+.summary-card p:last-of-type {
+
+    margin-bottom: 2rem;
+
+}
+
+/* =========================
+   BACK TO HOME
+========================= */
+
+.back-home-section {
+
+    padding-bottom: 6rem;
+
+}
+
+.back-home-wrapper {
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+/* =========================
+   SECTION VARIANTS
+========================= */
+
+.final-system-section {
+
+    position: relative;
+
+}
+
+.validation-section {
+
+    position: relative;
+
+}
+
+.takeaways-section {
+
+    position: relative;
+
+}
+
+/* =========================
+   CASE STUDY EMPHASIS
+========================= */
+
+.case-section:nth-child(even) {
+
+    position: relative;
+
+}
+
+.case-section:nth-child(even)::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(255,255,255,.01),
+            transparent
+        );
+
+    pointer-events: none;
+
+}
+
+body.light-mode .case-section:nth-child(even)::before {
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(0,0,0,.015),
+            transparent
+        );
+
+}
+
+/* =========================
+   CASE STUDY IMAGE HOVER
+========================= */
+
+.case-hero-image img,
+.challenge-image img,
+.validation-image img {
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+
+}
+
+.case-hero-image img:hover,
+.challenge-image img:hover,
+.validation-image img:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: var(--shadow-lg);
+
+}
+
+/* =========================
+   DESIGN CARD IMAGE HOVER
+========================= */
+
+.design-card {
+
+    cursor: pointer;
+
+}
+
+.design-card img {
+
+    transition: transform .5s ease;
+
+}
+
+.design-card:hover img {
+
+    transform: scale(1.03);
+
+}
+
+/* =========================
+   CASE STUDY ANIMATION
+========================= */
+
+.challenge-item,
+.business-card,
+.design-card,
+.takeaway-card {
+
+    animation: fadeUp .6s ease both;
+
+}
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+/* =========================
+   LARGE SCREEN OPTIMIZATION
+========================= */
+
+@media (min-width: 1440px) {
+
+    .case-hero-image img {
+
+        max-width: 1200px;
+
+    }
+
+    .summary-card {
+
+        padding: 5rem;
+
+    }
+
+}
+/* =====================================================
+   PART 4
+   ADVANCED COMPONENTS
+   Carousel
+   Showcase
+   Modal
+   Animations
+   Premium Effects
+===================================================== */
+
+/* =========================
+   SHOWCASE CAROUSEL
+========================= */
+
+.showcase-carousel {
+
+    display: flex;
+
+    gap: 1.5rem;
+
+    overflow-x: auto;
+
+    padding-bottom: 1rem;
+
+    scroll-snap-type: x mandatory;
+
+    scrollbar-width: thin;
+
+    scrollbar-color:
+        var(--border)
+        transparent;
+
+}
+
+.showcase-carousel::-webkit-scrollbar {
+
+    height: 10px;
+
+}
+
+.showcase-carousel::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+.showcase-carousel::-webkit-scrollbar-thumb {
+
+    background: var(--border);
+
+    border-radius: 999px;
+
+}
+
+.showcase-carousel::-webkit-scrollbar-thumb:hover {
+
+    background: var(--text-secondary);
+
+}
+
+/* =========================
+   SHOWCASE SLIDE
+========================= */
+
+.showcase-slide {
+
+    min-width: 700px;
+
+    flex-shrink: 0;
+
+    scroll-snap-align: start;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-xl);
+
+    overflow: hidden;
+
+    transition: var(--transition);
+
+}
+
+.showcase-slide:hover {
+
+    transform: translateY(-5px);
+
+    background: var(--surface-2);
+
+}
+
+.showcase-slide img {
+
+    width: 100%;
+
+    height: 420px;
+
+    object-fit: cover;
+
+}
+
+.showcase-info {
+
+    padding: 2rem;
+
+}
+
+.showcase-info h3 {
+
+    margin-bottom: .75rem;
+
+}
+
+/* =========================
+   CAROUSEL HINT
+========================= */
+
+.showcase-carousel::after {
+
+    content: "";
+
+    min-width: 1px;
+
+}
+
+.showcase-carousel {
+
+    cursor: grab;
+
+}
+
+.showcase-carousel:active {
+
+    cursor: grabbing;
+
+}
+
+/* =========================
+   PREMIUM GLASS EFFECTS
+========================= */
+
+.case-study-card,
+.summary-card,
+.contact-v2-card {
+
+    backdrop-filter: blur(18px);
+
+}
+
+body.light-mode .case-study-card,
+body.light-mode .summary-card,
+body.light-mode .contact-v2-card {
+
+    backdrop-filter: blur(14px);
+
+}
+
+/* =========================
+   HERO GRADIENT GLOW
+========================= */
+
+.hero-v2 {
+
+    position: relative;
+
+}
+
+.hero-v2::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    border-radius: 50%;
+
+    top: -200px;
+
+    right: -150px;
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(59,130,246,.18),
+            transparent 70%
+        );
+
+    pointer-events: none;
+
+    z-index: -1;
+
+}
+
+body.light-mode .hero-v2::before {
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(59,130,246,.10),
+            transparent 70%
+        );
+
+}
+
+/* =========================
+   CASE HERO GLOW
+========================= */
+
+.case-hero {
+
+    position: relative;
+
+}
+
+.case-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 700px;
+
+    height: 700px;
+
+    top: -350px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(255,255,255,.04),
+            transparent 70%
+        );
+
+    pointer-events: none;
+
+    z-index: -1;
+
+}
+
+body.light-mode .case-hero::before {
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(0,0,0,.04),
+            transparent 70%
+        );
+
+}
+
+/* =========================
+   PREMIUM HOVER SYSTEM
+========================= */
+
+.case-study-card,
+.secondary-project-card,
+.experience-card,
+.value-card,
+.business-card,
+.challenge-item,
+.takeaway-card,
+.skill-box {
+
+    transition:
+        transform .25s ease,
+        background-color .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease;
+
+}
+
+.case-study-card:hover,
+.secondary-project-card:hover,
+.experience-card:hover,
+.value-card:hover,
+.business-card:hover,
+.challenge-item:hover,
+.takeaway-card:hover,
+.skill-box:hover {
+
+    box-shadow: var(--shadow-md);
+
+}
+
+/* =========================
+   IMAGE ZOOM EFFECT
+========================= */
+
+.case-study-image {
+
+    overflow: hidden;
+
+    border-radius: var(--radius-lg);
+
+}
+
+.case-study-image img {
+
+    transition:
+        transform .6s ease;
+
+}
+
+.case-study-card:hover .case-study-image img {
+
+    transform: scale(1.02);
+
+}
+
+/* =========================
+   PROJECT CARD IMAGE ZOOM
+========================= */
+
+.secondary-project-image {
+
+    overflow: hidden;
+
+}
+
+.secondary-project-image img {
+
+    transition: transform .6s ease;
+
+}
+
+.secondary-project-card:hover
+.secondary-project-image img {
+
+    transform: scale(1.04);
+
+}
+
+/* =========================
+   SCROLL REVEAL SUPPORT
+========================= */
+
+.reveal {
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    transition:
+
+        opacity .7s ease,
+        transform .7s ease;
+
+}
+
+.reveal.active {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+/* =========================
+   STAGGER ANIMATION
+========================= */
+
+.value-card:nth-child(1),
+.business-card:nth-child(1),
+.takeaway-card:nth-child(1) {
+
+    transition-delay: .05s;
+
+}
+
+.value-card:nth-child(2),
+.business-card:nth-child(2),
+.takeaway-card:nth-child(2) {
+
+    transition-delay: .10s;
+
+}
+
+.value-card:nth-child(3),
+.business-card:nth-child(3),
+.takeaway-card:nth-child(3) {
+
+    transition-delay: .15s;
+
+}
+
+.value-card:nth-child(4),
+.takeaway-card:nth-child(4) {
+
+    transition-delay: .20s;
+
+}
+
+/* =========================
+   IMAGE MODAL SUPPORT
+========================= */
+
+.image-modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+
+        rgba(0,0,0,.85);
+
+    z-index: 9999;
+
+    padding: 2rem;
+
+}
+
+.image-modal.active {
+
+    display: flex;
+
+}
+
+.image-modal img {
+
+    max-width: 95vw;
+
+    max-height: 90vh;
+
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-lg);
+
+}
+
+.image-modal-close {
+
+    position: absolute;
+
+    top: 24px;
+
+    right: 24px;
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.12);
+
+    color: white;
+
+    font-size: 1.5rem;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+
+}
+
+/* =========================
+   TAG HOVER EFFECT
+========================= */
+
+.case-role-tags span,
+.case-study-tags span,
+.secondary-tags span,
+.tool-pill {
+
+    transition:
+        background-color .25s ease,
+        transform .25s ease;
+
+}
+
+.case-role-tags span:hover,
+.case-study-tags span:hover,
+.secondary-tags span:hover,
+.tool-pill:hover {
+
+    transform: translateY(-2px);
+
+}
+
+/* =========================
+   BUTTON MICRO INTERACTION
+========================= */
+
+.btn {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.btn::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    transform: translateX(-100%);
+
+    background:
+
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.12),
+            transparent
+        );
+
+    transition: transform .7s ease;
+
+}
+
+.btn:hover::before {
+
+    transform: translateX(100%);
+
+}
+
+/* =========================
+   CASE STUDY LINK EFFECT
+========================= */
+
+.case-study-link {
+
+    transition: gap .25s ease;
+
+}
+
+.case-study-link:hover {
+
+    gap: .9rem;
+
+}
+
+/* =========================
+   SOFT DIVIDER
+========================= */
+
+.soft-divider {
+
+    width: 100%;
+
+    height: 1px;
+
+    background: var(--border);
+
+    margin: 4rem 0;
+
+}
+
+/* =========================
+   PERFORMANCE
+========================= */
+
+.case-study-card,
+.secondary-project-card,
+.showcase-slide,
+.design-card {
+
+    will-change:
+        transform;
+
+}
+
+/* =====================================================
+   PART 5
+   RESPONSIVE
+   ACCESSIBILITY
+   FINAL POLISH
+===================================================== */
+
+/* =========================
+   LARGE TABLET
+========================= */
+
+@media (max-width: 1200px) {
+
+    .hero-v2-grid {
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        gap: 3rem;
+
+    }
+
+    .hero-buttons {
+
+        justify-content: center;
+
+    }
+
+    .hero-description {
+
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+
+    .case-study-card {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .challenge-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .validation-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .secondary-project-card {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .experience-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 992px) {
+
+    .business-understanding {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .design-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .skills-v2-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .value-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .takeaway-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .showcase-slide {
+
+        min-width: 85vw;
+
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+
+    .nav-wrapper {
+
+        height: 68px;
+
+    }
+
+    .nav-links {
+
+        display: none;
+
+    }
+
+    /* TYPOGRAPHY */
+
+    h1 {
+
+        font-size: clamp(2.8rem, 12vw, 4rem);
+
+        letter-spacing: -2px;
+
+    }
+
+    h2 {
+
+        font-size: 2rem;
+
+    }
+
+    .section-heading {
+
+        margin-bottom: 2.5rem;
+
+    }
+
+    /* HERO */
+
+    .hero-v2,
+    .case-hero {
+
+        padding-top: 6rem;
+
+        padding-bottom: 4rem;
+
+    }
+
+    .hero-profile {
+
+        order: -1;
+
+    }
+
+    .profile-card {
+
+        width: 220px;
+
+        height: 220px;
+
+    }
+
+    .hero-description {
+
+        font-size: 1rem;
+
+    }
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .hero-buttons .btn {
+
+        width: 100%;
+
+    }
+
+    /* PROOF BAR */
+
+    .proof-items {
+
+        justify-content: flex-start;
+
+        overflow-x: auto;
+
+        flex-wrap: nowrap;
+
+        padding-bottom: .5rem;
+
+    }
+
+    .proof-pill {
+
+        flex-shrink: 0;
+
+    }
+
+    /* CASE HERO */
+
+    .case-role-tags {
+
+        justify-content: center;
+
+    }
+
+    .case-role-tags span {
+
+        font-size: .82rem;
+
+    }
+
+    /* SECTION SPACING */
+
+    .case-section,
+    .featured-case-study,
+    .other-projects,
+    .experience-v2,
+    .skills-v2,
+    .contact-v2 {
+
+        padding: 4.5rem 0;
+
+    }
+
+    /* CARD PADDING */
+
+    .case-study-card,
+    .contact-v2-card,
+    .summary-card {
+
+        padding: 1.5rem;
+
+    }
+
+    .experience-card,
+    .business-card,
+    .challenge-item,
+    .takeaway-card,
+    .skill-box {
+
+        padding: 1.5rem;
+
+    }
+
+    /* PROJECT CARD */
+
+    .secondary-project-content {
+
+        padding: 1.5rem;
+
+    }
+
+    /* VALUE GRID */
+
+    .value-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    /* SHOWCASE */
+
+    .showcase-slide {
+
+        min-width: 92vw;
+
+    }
+
+    .showcase-slide img {
+
+        height: 260px;
+
+    }
+
+    .showcase-info {
+
+        padding: 1.5rem;
+
+    }
+
+    /* DESIGN */
+
+    .design-card img {
+
+        height: 220px;
+
+    }
+
+    .design-content {
+
+        padding: 1.25rem;
+
+    }
+
+    /* CONTACT */
+
+    .contact-actions {
+
+        flex-direction: column;
+
+    }
+
+    .contact-actions .btn {
+
+        width: 100%;
+
+    }
+
+    /* FOOTER */
+
+    .footer-content {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 576px) {
+
+    .container {
+
+        width:
+            min(
+                calc(100% - 24px),
+                var(--container)
+            );
+
+    }
+
+    h1 {
+
+        font-size: 2.5rem;
+
+    }
+
+    h2 {
+
+        font-size: 1.75rem;
+
+    }
+
+    h3 {
+
+        font-size: 1.2rem;
+
+    }
+
+    .profile-card {
+
+        width: 180px;
+
+        height: 180px;
+
+    }
+
+    .proof-pill {
+
+        font-size: .85rem;
+
+        padding: .75rem 1rem;
+
+    }
+
+    .case-role-tags {
+
+        gap: .5rem;
+
+    }
+
+    .case-role-tags span {
+
+        padding: .6rem .8rem;
+
+        font-size: .78rem;
+
+    }
+
+    .case-study-tags span,
+    .secondary-tags span {
+
+        font-size: .78rem;
+
+    }
+
+    .showcase-slide {
+
+        min-width: 95vw;
+
+    }
+
+    .showcase-slide img {
+
+        height: 220px;
+
+    }
+
+}
+
+/* =========================
+   EXTRA SMALL
+========================= */
+
+@media (max-width: 400px) {
+
+    h1 {
+
+        font-size: 2.2rem;
+
+    }
+
+    h2 {
+
+        font-size: 1.55rem;
+
+    }
+
+    .profile-card {
+
+        width: 160px;
+
+        height: 160px;
+
+    }
+
+    .btn {
+
+        padding: 13px 18px;
+
+    }
+
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+a:focus,
+button:focus,
+.btn:focus {
+
+    outline: 2px solid var(--accent);
+
+    outline-offset: 4px;
+
+}
+
+img {
+
+    max-width: 100%;
+
+}
+
+button,
+a {
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+/* =========================
+   THEME TRANSITIONS
+========================= */
+
+body,
+.navbar,
+.case-study-card,
+.secondary-project-card,
+.experience-card,
+.business-card,
+.challenge-item,
+.takeaway-card,
+.skill-box,
+.contact-v2-card,
+.summary-card,
+.showcase-slide {
+
+    transition:
+
+        background-color .25s ease,
+        color .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease;
+
+}
+
+/* =========================
+   IMAGE LOADING EFFECT
+========================= */
+
+img {
+
+    opacity: 1;
+
+    transition:
+        opacity .3s ease,
+        transform .4s ease;
+
+}
+
+/* =========================
+   LOADED STATE
+========================= */
+
+body.loaded {
+
+    opacity: 1;
+
+}
+
+body {
+
+    opacity: 1;
+
+}
+
+/* =========================
+   UTILITY CLASSES
+========================= */
+
+.hidden {
+
+    display: none !important;
+
+}
+
+.text-center {
+
+    text-align: center;
+
+}
+
+.w-full {
+
+    width: 100%;
+
+}
+
+.rounded {
+
+    border-radius: var(--radius-lg);
+
+}
+
+.shadow {
+
+    box-shadow: var(--shadow-md);
+
+}
+
+.flex-center {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+/* =========================
+   FINAL VERSION
+========================= */
+
+/*
+=====================================
+
+Dhira Francesco Portfolio V2
+
+Design:
+Apple + Vercel + Linear
+
+Pages:
+- index.html
+- inventory.html
+- maintenance.html
+- serina.html
+
+Features:
+- Dark / Light Mode
+- Responsive Design
+- Case Study Layout
+- Horizontal Showcase Carousel
+- Scroll Reveal Animation
+- Modern Card System
+
+Version: 2.0
+
+=====================================
+*/

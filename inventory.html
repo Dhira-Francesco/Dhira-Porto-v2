@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Inventory Management System | Dhira Francesco
+    </title>
+
+    <meta name="description"
+        content="Inventory Management System case study developed for PT Perdana Bearing Sejahtera by Dhira Francesco.">
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         NAVBAR
+    ========================================== -->
+
+    <header class="navbar">
+
+        <div class="container nav-wrapper">
+
+            <a href="index.html"
+                class="logo">
+
+                DHIRA FRANCESCO
+
+            </a>
+
+            <div class="nav-actions">
+
+                <button id="themeToggle"
+                    class="theme-btn">
+
+                    🌙
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ==========================================
+         HERO
+    ========================================== -->
+
+    <section class="case-hero">
+
+        <div class="container">
+
+            <span class="case-label">
+
+                FEATURED CASE STUDY
+
+            </span>
+
+            <h1>
+
+                Inventory Management System
+
+            </h1>
+
+            <p class="case-company">
+
+                PT Perdana Bearing Sejahtera
+
+            </p>
+
+            <p class="case-intro">
+
+                A web-based inventory management system
+                designed to improve stock visibility,
+                support inventory operations,
+                and provide structured reporting
+                through a centralized platform.
+
+            </p>
+
+            <div class="case-role-tags">
+
+                <span>Requirement Gathering</span>
+
+                <span>Business Analysis</span>
+
+                <span>System Analysis</span>
+
+                <span>Database Design</span>
+
+                <span>UI/UX Design</span>
+
+                <span>Development</span>
+
+                <span>UAT</span>
+
+            </div>
+
+            <div class="case-hero-image">
+
+                <img src="assets/inventory/dashboard.png"
+                    alt="Inventory Dashboard">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         THE CHALLENGE
+    ========================================== -->
+
+    <section class="case-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>
+
+                    THE CHALLENGE
+
+                </span>
+
+                <h2>
+
+                    Understanding Operational Problems
+
+                </h2>
+
+            </div>
+
+            <div class="challenge-layout">
+
+                <!-- LEFT -->
+
+                <div class="challenge-points">
+
+                    <div class="challenge-item">
+
+                        <h3>
+
+                            Manual Spreadsheet Tracking
+
+                        </h3>
+
+                        <p>
+
+                            Inventory data was managed
+                            using spreadsheets and manual records.
+
+                        </p>
+
+                    </div>
+
+                    <div class="challenge-item">
+
+                        <h3>
+
+                            Stock Visibility Issues
+
+                        </h3>
+
+                        <p>
+
+                            Monitoring inventory levels
+                            across operational activities
+                            was difficult.
+
+                        </p>
+
+                    </div>
+
+                    <div class="challenge-item">
+
+                        <h3>
+
+                            Reporting Challenges
+
+                        </h3>
+
+                        <p>
+
+                            Reporting processes required
+                            manual compilation and validation.
+
+                        </p>
+
+                    </div>
+
+                    <div class="challenge-item">
+
+                        <h3>
+
+                            Data Consistency Risks
+
+                        </h3>
+
+                        <p>
+
+                            Information stored in multiple files
+                            increased the risk of discrepancies.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT -->
+
+                <div class="challenge-image">
+
+                    <img src="assets/inventory/flow chart.png"
+                        alt="Business Process Flow">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         UNDERSTANDING THE BUSINESS
+    ========================================== -->
+
+    <section class="case-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>
+
+                    UNDERSTANDING THE BUSINESS
+
+                </span>
+
+                <h2>
+
+                    From Stakeholder Discussions
+                    to System Requirements
+
+                </h2>
+
+            </div>
+
+            <div class="business-understanding">
+
+                <div class="business-card">
+
+                    <h3>
+
+                        Stakeholder Interviews
+
+                    </h3>
+
+                    <p>
+
+                        Conducted discussions with stakeholders
+                        to understand operational workflows,
+                        challenges,
+                        and expectations.
+
+                    </p>
+
+                </div>
+
+                <div class="business-card">
+
+                    <h3>
+
+                        Business Process Analysis
+
+                    </h3>
+
+                    <p>
+
+                        Identified existing workflows,
+                        bottlenecks,
+                        and information requirements.
+
+                    </p>
+
+                </div>
+
+                <div class="business-card">
+
+                    <h3>
+
+                        Requirement Gathering
+
+                    </h3>
+
+                    <p>
+
+                        Translated operational needs
+                        into functional requirements
+                        for the proposed system.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         DESIGNING THE SOLUTION
+    ========================================== -->
+
+    <section class="case-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>
+
+                    DESIGNING THE SOLUTION
+
+                </span>
+
+                <h2>
+
+                    Turning Requirements
+                    Into System Design
+
+                </h2>
+
+            </div>
+
+            <div class="design-grid">
+
+                <!-- USE CASE -->
+
+                <div class="design-card">
+
+                    <img src="assets/inventory/use case.jpg"
+                        alt="Use Case Diagram">
+
+                    <div class="design-content">
+
+                        <h3>
+
+                            Use Case Diagram
+
+                        </h3>
+
+                        <p>
+
+                            Defined user interactions
+                            and system functionality
+                            based on gathered requirements.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- ERD -->
+
+                <div class="design-card">
+
+                    <img src="assets/inventory/ERD-FISIKAL FIX.drawio (1).png"
+                        alt="ERD">
+
+                    <div class="design-content">
+
+                        <h3>
+
+                            Database Design
+
+                        </h3>
+
+                        <p>
+
+                            Designed a physical ERD
+                            supporting inventory transactions,
+                            reporting,
+                            and user management.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- WIREFRAME -->
+
+                <div class="design-card">
+
+                    <img src="assets/inventory/wireframe.jpg"
+                        alt="Wireframe">
+
+                    <div class="design-content">
+
+                        <h3>
+
+                            Interface Design
+
+                        </h3>
+
+                        <p>
+
+                            Created wireframes
+                            to visualize workflows
+                            and improve usability.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         PART 2 STARTS HERE
+    ========================================== -->
+        <!-- ==========================================
+         FINAL SYSTEM SHOWCASE
+    ========================================== -->
+
+    <section class="case-section final-system-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>
+                    FINAL SYSTEM
+                </span>
+
+                <h2>
+                    System Showcase
+                </h2>
+
+                <p class="section-subtitle">
+
+                    The final solution provides inventory visibility,
+                    product management,
+                    stock movement tracking,
+                    and reporting capabilities through a centralized platform.
+
+                </p>
+
+            </div>
+
+            <!-- HORIZONTAL SHOWCASE -->
+
+            <div class="showcase-carousel">
+
+                <!-- DASHBOARD -->
+
+                <div class="showcase-slide">
+
+                    <img src="assets/inventory/dashboard.png"
+                        alt="Dashboard">
+
+                    <div class="showcase-info">
+
+                        <h3>
+                            Dashboard
+                        </h3>
+
+                        <p>
+
+                            Centralized overview of inventory information,
+                            operational summaries,
+                            and key stock indicators.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PRODUCT -->
+
+                <div class="showcase-slide">
+
+                    <img src="assets/inventory/halaman_product_list.png"
+                        alt="Product Management">
+
+                    <div class="showcase-info">
+
+                        <h3>
+                            Product Management
+                        </h3>
+
+                        <p>
+
+                            Manage product master data
+                            and maintain inventory records
+                            in a structured format.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- TRANSFER -->
+
+                <div class="showcase-slide">
+
+                    <img src="assets/inventory/transaksi list.png"
+                        alt="Transfer Stock">
+
+                    <div class="showcase-info">
+
+                        <h3>
+                            Stock Transfer
+                        </h3>
+
+                        <p>
+
+                            Record inventory movement
+                            between operational locations
+                            and maintain traceability.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- REPORT -->
+
+                <div class="showcase-slide">
+
+                    <img src="assets/inventory/laporan.png"
+                        alt="Reporting">
+
+                    <div class="showcase-info">
+
+                        <h3>
+                            Reporting
+                        </h3>
+
+                        <p>
+
+                            Generate structured inventory
+                            and transaction reports
+                            for operational monitoring.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         VALIDATION
+    ========================================== -->
+
+    <section class="case-section validation-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>
+                    VALIDATION
+                </span>
+
+                <h2>
+                    User Acceptance Testing
+                </h2>
+
+            </div>
+
+            <div class="validation-layout">
+
+                <div class="validation-image">
+
+                    <img src="assets/inventory/uat.jpg"
+                        alt="User Acceptance Testing">
+
+                </div>
+
+                <div class="validation-content">
+
+                    <h3>
+                        Confirming Business Requirements
+                    </h3>
+
+                    <p>
+
+                        The system was evaluated through
+                        User Acceptance Testing (UAT)
+                        with stakeholders and intended users.
+
+                    </p>
+
+                    <p>
+
+                        Test scenarios were executed
+                        to verify that the implemented features
+                        aligned with operational requirements
+                        and expected workflows.
+
+                    </p>
+
+                    <p>
+
+                        Feedback collected during validation
+                        was used to refine system functionality
+                        and improve usability.
+
+                    </p>
+
+                    <p>
+
+                        For portfolio presentation purposes,
+                        names and signatures should be blurred
+                        to protect confidentiality.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         KEY TAKEAWAYS
+    ========================================== -->
+
+    <section class="case-section takeaways-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>
+                    KEY TAKEAWAYS
+                </span>
+
+                <h2>
+                    What I Learned
+                </h2>
+
+            </div>
+
+            <div class="takeaway-grid">
+
+                <div class="takeaway-card">
+
+                    <h3>
+                        Requirement Gathering
+                    </h3>
+
+                    <p>
+
+                        Learned how to gather
+                        and validate requirements
+                        from multiple stakeholders
+                        with different operational needs.
+
+                    </p>
+
+                </div>
+
+                <div class="takeaway-card">
+
+                    <h3>
+                        Business Analysis
+                    </h3>
+
+                    <p>
+
+                        Improved my ability
+                        to analyze business processes
+                        and identify opportunities
+                        for digital solutions.
+
+                    </p>
+
+                </div>
+
+                <div class="takeaway-card">
+
+                    <h3>
+                        System Design
+                    </h3>
+
+                    <p>
+
+                        Translated business requirements
+                        into system structures,
+                        database designs,
+                        and interface concepts.
+
+                    </p>
+
+                </div>
+
+                <div class="takeaway-card">
+
+                    <h3>
+                        Validation
+                    </h3>
+
+                    <p>
+
+                        Learned the importance
+                        of validating solutions
+                        through user feedback
+                        and acceptance testing.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         PROJECT SUMMARY
+    ========================================== -->
+
+    <section class="case-summary">
+
+        <div class="container">
+
+            <div class="summary-card">
+
+                <span>
+                    PROJECT SUMMARY
+                </span>
+
+                <h2>
+                    End-to-End System Development Experience
+                </h2>
+
+                <p>
+
+                    This project demonstrates experience across
+                    requirement gathering,
+                    business process analysis,
+                    system analysis,
+                    database design,
+                    interface design,
+                    development,
+                    and user acceptance testing.
+
+                </p>
+
+                <p>
+
+                    More importantly,
+                    it reflects the ability to understand
+                    business challenges
+                    and translate them into practical
+                    digital solutions.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         BACK TO HOME
+    ========================================== -->
+
+    <section class="back-home-section">
+
+        <div class="container">
+
+            <div class="back-home-wrapper">
+
+                <a href="index.html"
+                    class="btn btn-secondary">
+
+                    ← Back to Portfolio
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer-v2">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div>
+
+                    <strong>
+                        Dhira Francesco
+                    </strong>
+
+                    <p>
+                        Information Systems Graduate
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <p>
+                        © 2026 Dhira Francesco.
+                        All Rights Reserved.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
